@@ -1,0 +1,64 @@
+{
+  "words": [
+    {
+      "word": "JAVASCRIPT",
+      "hint": "Popular programming language for web development"
+    },
+    {
+      "word": "REACT",
+      "hint": "JavaScript library for building user interfaces"
+    },
+    {
+      "word": "COMPUTER",
+      "hint": "Electronic device for processing data"
+    },
+    {
+      "word": "PROGRAMMING",
+      "hint": "Writing instructions for computers"
+    },
+    {
+      "word": "DATABASE",
+      "hint": "Organized collection of structured information"
+    },
+    {
+      "word": "ALGORITHM",
+      "hint": "Step-by-step procedure for solving a problem"
+    },
+    {
+      "word": "FUNCTION",
+      "hint": "Reusable block of code"
+    },
+    {
+      "word": "VARIABLE",
+      "hint": "Container for storing data values"
+    },
+    {
+      "word": "INTERNET",
+      "hint": "Global network connecting millions of computers"
+    },
+    {
+      "word": "SOFTWARE",
+      "hint": "Programs and operating information used by a computer"
+    },
+    {
+      "word": "HARDWARE",
+      "hint": "Physical components of a computer system"
+    },
+    {
+      "word": "KEYBOARD",
+      "hint": "Input device with keys for typing"
+    },
+    {
+      "word": "MONITOR",
+      "hint": "Display screen for viewing computer output"
+    },
+    {
+      "word": "NETWORK",
+      "hint": "Interconnected system of computers"
+    },
+    {
+      "word": "PYTHON",
+      "hint": "High-level programming language known for readability"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hangman Game - 3D Edition</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="background-pattern"></div>
+        
+        <div id="game-card">
+            <h1 id="game-title">🎮 Hangman Game 🎮</h1>
+            
+            <div id="main-content">
+                <div id="visual-section">
+                    <div id="scene-container"></div>
+                    <div id="status-display">
+                        <p id="status-emoji">✅ Perfect!</p>
+                        <p id="status-text">Wrong Guesses: <span id="wrong-count">0</span> / <span id="max-count">6</span></p>
+                    </div>
+                </div>
+                
+                <div id="game-section">
+                    <div id="hint-box">
+                        <p class="hint-label">HINT:</p>
+                        <p id="hint-text">Loading...</p>
+                    </div>
+                    
+                    <div id="word-display">
+                        <p id="word-text">_ _ _ _</p>
+                    </div>
+                    
+                    <div id="game-over-box" class="hidden">
+                        <div id="result-icon"></div>
+                        <h2 id="result-title"></h2>
+                        <p id="result-message"></p>
+                        <button id="play-again-btn">Play Again</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="letter-section">
+                <p id="letter-instruction">Select a Letter:</p>
+                <div id="letter-grid"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
